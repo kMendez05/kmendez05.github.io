@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Bar chart of word-formation processes in 218 cybersecurity glossary terms">
+<rect width="640" height="400" fill="#ffffff"/>
+<text x="320" y="34" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1f2328" text-anchor="middle">Word formation in 218 cybersecurity terms</text>
+<text x="218" y="89" font-family="system-ui, sans-serif" font-size="14" fill="#1f2328" text-anchor="end">Compounding</text>
+<rect x="230" y="60" width="360" height="48" rx="4" fill="#510c76"/>
+<text x="598" y="89" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1f2328">80</text>
+<text x="218" y="155" font-family="system-ui, sans-serif" font-size="14" fill="#1f2328" text-anchor="end">Acronyms &amp; alphabetisms</text>
+<rect x="230" y="126" width="202" height="48" rx="4" fill="#510c76"/>
+<text x="440" y="155" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1f2328">45</text>
+<text x="218" y="221" font-family="system-ui, sans-serif" font-size="14" fill="#1f2328" text-anchor="end">Other</text>
+<rect x="230" y="192" width="171" height="48" rx="4" fill="#510c76"/>
+<text x="409" y="221" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1f2328">38</text>
+<text x="218" y="287" font-family="system-ui, sans-serif" font-size="14" fill="#1f2328" text-anchor="end">Metaphor &amp; semantic shifting</text>
+<rect x="230" y="258" width="135" height="48" rx="4" fill="#510c76"/>
+<text x="373" y="287" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1f2328">30</text>
+<text x="218" y="353" font-family="system-ui, sans-serif" font-size="14" fill="#1f2328" text-anchor="end">Blending</text>
+<rect x="230" y="324" width="112" height="48" rx="4" fill="#510c76"/>
+<text x="350" y="353" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1f2328">25</text>
+</svg>
