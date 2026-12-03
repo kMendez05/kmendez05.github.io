@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Graph of St. Thomas campus buildings connected by energy lines">
+<rect width="640" height="400" fill="#ffffff"/>
+<line x1="151" y1="50" x2="151" y2="122" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="151" y1="50" x2="84" y2="180" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="151" y1="50" x2="218" y2="161" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="151" y1="122" x2="84" y2="180" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="151" y1="122" x2="218" y2="161" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="84" y1="180" x2="218" y2="161" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="84" y1="180" x2="151" y2="226" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="218" y1="161" x2="151" y2="226" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="151" y1="226" x2="84" y2="292" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="151" y1="226" x2="218" y2="292" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="84" y1="292" x2="218" y2="292" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="352" y1="161" x2="419" y2="95" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="352" y1="161" x2="352" y2="259" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="352" y1="161" x2="419" y2="226" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="419" y1="95" x2="419" y2="226" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="419" y1="95" x2="486" y2="180" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="419" y1="226" x2="352" y2="259" stroke="#7a9e7e" stroke-width="3"/>
+<line x1="352" y1="357" x2="486" y2="357" stroke="#7a9e7e" stroke-width="3"/>
+<circle cx="486" cy="357" r="7" fill="#510c76"/>
+<text x="496" y="349" font-family="system-ui, sans-serif" font-size="11" fill="#1f2328" stroke="#ffffff" stroke-width="3" paint-order="stroke">Anderson Student Center</text>
+<circle cx="151" cy="226" r="7" fill="#510c76"/>
+<text x="161" y="218" font-family="system-ui, sans-serif" font-size="11" fill="#1f2328" stroke="#ffffff" stroke-width="3" paint-order="stroke">Anderson Parking Facility</text>
+<circle cx="84" cy="292" r="7" fill="#510c76"/>
+<text x="94" y="284" font-family="system-ui, sans-serif" font-size="11" fill="#1f2328" stroke="#ffffff" stroke-width="3" paint-order="stroke">Binz Refectory</text>
+<circle cx="218" cy="292" r="7" fill="#510c76"/>
+<text x="228" y="284" font-family="system-ui, sans-serif" font-size="11" fill="#1f2328" stroke="#ffffff" stroke-width="3" paint-order="stroke">Brady Educational Center</text>
+<circle cx="151" cy="50" r="7" fill="#510c76"/>
+<text x="161" y="42" font-family="system-ui, sans-serif" font-size="11" fill="#1f2328" stroke="#ffffff" stroke-width="3" paint-order="stroke">Microgrid Research / Greenhouse</text>
+<circle cx="419" cy="95" r="7" fill="#510c76"/>
+<text x="429" y="87" font-family="system-ui, sans-serif" font-size="11" fill="#1f2328" stroke="#ffffff" stroke-width="3" paint-order="stroke">Frey Residence Hall</text>
+<circle cx="419" cy="226" r="7" fill="#510c76"/>
+<text x="429" y="218" font-family="system-ui, sans-serif" font-size="11" fill="#1f2328" stroke="#ffffff" stroke-width="3" paint-order="stroke">Murray-Herrick Campus Center</text>
+<circle cx="352" cy="161" r="7" fill="#510c76"/>
+<text x="362" y="153" font-family="system-ui, sans-serif" font-size="11" fill="#1f2328" stroke="#ffffff" stroke-width="3" paint-order="stroke">O&#x27;Shaughnessy Educational Center</text>
+<circle cx="352" cy="259" r="7" fill="#510c76"/>
+<text x="362" y="251" font-family="system-ui, sans-serif" font-size="11" fill="#1f2328" stroke="#ffffff" stroke-width="3" paint-order="stroke">O&#x27;Shaughnessy-Frey Library Center</text>
+<circle cx="84" cy="180" r="7" fill="#510c76"/>
+<text x="94" y="172" font-family="system-ui, sans-serif" font-size="11" fill="#1f2328" stroke="#ffffff" stroke-width="3" paint-order="stroke">O&#x27;Shaughnessy Science Hall</text>
+<circle cx="151" cy="122" r="7" fill="#510c76"/>
+<text x="161" y="114" font-family="system-ui, sans-serif" font-size="11" fill="#1f2328" stroke="#ffffff" stroke-width="3" paint-order="stroke">Owens Science Hall</text>
+<circle cx="352" cy="357" r="7" fill="#510c76"/>
+<text x="362" y="349" font-family="system-ui, sans-serif" font-size="11" fill="#1f2328" stroke="#ffffff" stroke-width="3" paint-order="stroke">O&#x27;Shaughnessy Stadium</text>
+<circle cx="218" cy="161" r="7" fill="#510c76"/>
+<text x="228" y="153" font-family="system-ui, sans-serif" font-size="11" fill="#1f2328" stroke="#ffffff" stroke-width="3" paint-order="stroke">Schoenecker Center</text>
+<circle cx="486" cy="180" r="7" fill="#510c76"/>
+<text x="496" y="172" font-family="system-ui, sans-serif" font-size="11" fill="#1f2328" stroke="#ffffff" stroke-width="3" paint-order="stroke">Schoenecker Hall North</text>
+<circle cx="84" cy="331" r="7" fill="#510c76"/>
+<text x="94" y="323" font-family="system-ui, sans-serif" font-size="11" fill="#1f2328" stroke="#ffffff" stroke-width="3" paint-order="stroke">Center for Well-Being</text>
+<circle cx="151" cy="357" r="7" fill="#510c76"/>
+<text x="161" y="349" font-family="system-ui, sans-serif" font-size="11" fill="#1f2328" stroke="#ffffff" stroke-width="3" paint-order="stroke">Archbishop Ireland Library</text>
+</svg>
