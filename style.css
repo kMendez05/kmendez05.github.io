@@ -104,6 +104,9 @@ h3 { font-size: 1.25rem; }
 }
 .contact a:hover, .button:hover { background: var(--purple); color: #fff; }
 
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 2.5rem; align-items: center; }
+.headshot { width: 220px; height: 220px; border-radius: 50%; object-fit: cover; border: 5px solid var(--purple-tint); }
+
 /* Skills */
 .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
 .skill-group h3 { font-size: 1.05rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
@@ -166,6 +169,8 @@ h3 { font-size: 1.25rem; }
   .entry { grid-template-columns: 1fr; padding: 1.25rem; }
   .section { padding: 3rem 0; }
   .nav { justify-content: center; }
+  .hero-grid { grid-template-columns: 1fr; }
+  .headshot { order: -1; width: 160px; height: 160px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
