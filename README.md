@@ -33,3 +33,15 @@ Not every experience went smoothly. In Artificial Intelligence (CISC 440), I hel
 Outside of computer science, I volunteer every week with Hennepin County Library's Homework Help program, tutoring K-8 students. Explaining the same idea several different ways until one clicks is the same skill I use when I explain a security risk to someone who is not technical.
 
 When I started at St. Thomas, I saw technology mostly as a path to a good job and a good income. I still want those things, but I now see technology as something that should serve people beyond myself. I have also watched AI change quickly since my freshman year. It can make scams more convincing and malware easier to create, and AI tools that can browse or access company and personal data raise new questions about what they should be allowed to see. That makes this work more important, not less. After graduation, I plan to bring my Security+ and SC-200 certifications into a cybersecurity role, whether in a security operations center or in governance, risk, and compliance, where I can help keep people's information protected. Just as important, St. Thomas taught me that technical skills are only one piece of the puzzle. Clear communication, strong values, good relationships, and acting on what I believe matter just as much. Whether I am helping my parents through an online training or helping someone tell a real email from a scam, my goal stays the same: making technology safe, usable, and understandable for everyone.
+
+### References
+
+Wen-Ning Chen and Wei Jeng. 2025. Crafting Effective Metaphors for Science Communication: Insights from Cybersecurity Experts. *Proceedings of the Association for Information Science and Technology* 62, 1 (2025), 1383–1385. https://doi.org/10.1002/pra2.1411
+
+Hennepin County Library. 2026. Homework Help. Retrieved December 5, 2026 from https://www.hclib.org/programs/homework-help
+
+Michael Huemer. 2004. America's Unjust Drug War. In *The New Prohibition: Voices of Dissent Challenge the Drug War*, Bill Masters (Ed.). Accurate Press, St. Louis, MO, 133–144.
+
+Malwarebytes. 2026. Cybersecurity Glossary. Retrieved April 2026 from https://www.malwarebytes.com/glossary
+
+Christopher J. H. Wright. 2015. The Care of Creation, the Gospel and Our Mission. In *Creation Care in Christian Mission*, Kapya J. Kaoma (Ed.). Regnum Books International, Oxford, UK, 183–197.
